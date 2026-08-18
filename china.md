@@ -5,3 +5,8 @@ menu cocina de china
  plato
  plato 1
  plato 2
+
+
+ bebidas 
+ bebida 1 
+ bebida 2 
