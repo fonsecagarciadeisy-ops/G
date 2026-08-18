@@ -7,3 +7,8 @@ platos
 manjar de tres leches con mora 
 postre de arandano 
 postre de fresa con limon 
+
+bebidas
+jugo de almendras
+jugo de fresa 
+te de mora con leche 
