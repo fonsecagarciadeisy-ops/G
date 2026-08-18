@@ -10,3 +10,6 @@ menu cocina de china
  bebidas 
  bebida 1 
  bebida 2 
+
+ consejos 
+ combina los deliciosos sabores de nuestra bebida a tu gusto
