@@ -12,3 +12,6 @@ bebidas
 bebida 1 
 bebida 2 
 bebida 3 
+
+consejos 
+Elije bien el sabor que dejara tu pwaladar con ganas de mas!
