@@ -8,3 +8,8 @@ carne al barril
 carne de aguajas 
 chatas 
 
+Bebidas 
+Aguila con hielo 
+
+consejos 
+la carne al barril es la combinacion perfecta con una deliciosa aguila 
