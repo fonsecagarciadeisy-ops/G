@@ -11,4 +11,4 @@ poker mexicolandia
 soda de tajin 
 
 consejos 
-combina los mejores picantes con nuestra bebida de tajin 
+combina los mejores picantes con nuestra bebida de tajin it
